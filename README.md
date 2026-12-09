@@ -2,6 +2,8 @@
 
 **Fullstack & Android Developer** · Автоматизация бизнес-процессов от интерфейса до серверной инфраструктуры
 
+🌐 Сайт-портфолио: **[chumbakov.ru](https://chumbakov.ru)**
+
 Проектирую и запускаю цифровые продукты целиком — от мобильных приложений и веб-кабинетов до интеграций с CRM, платёжными системами, аналитикой и развёртывания на собственных серверах.
 
 ## Направления работы
@@ -19,5 +21,6 @@
 
 ## Контакты
 
+- Сайт и портфолио: [chumbakov.ru](https://chumbakov.ru)
 - Telegram: [@kostyachu](https://t.me/kostyachu)
 - Email: [kostyachu@gmail.com](mailto:kostyachu@gmail.com)
